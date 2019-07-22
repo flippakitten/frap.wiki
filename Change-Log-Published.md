@@ -1,5 +1,11 @@
 Have a look at the (Roadmap)[https://github.com/flippakitten/frap/wiki/Roadmap] for an idea of what's coming up in the next few releases.  
 
+**Version 0.0.5**
+* Added Thor - http://whatisthor.com/
+* Add some specs
+* Added a config file for the app using ERB templates (will be used for validation in upcoming releases)
+* generator skeleton and proposed usage
+
 **Version 0.0.3**
 * Add another test
 * Use `rails new app_name --api -T` to allow people to choose specific tests
