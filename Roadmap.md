@@ -1,5 +1,1 @@
-Next 
-* Create Frap resource generator
-  * dart ERB Templates
-* Ensure full test suite
-* accept rails db and templating params
+This have been moved to the [Github Project](https://github.com/flippakitten/frap/projects/1)
