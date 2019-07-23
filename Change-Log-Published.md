@@ -1,4 +1,5 @@
-Have a look at the (Roadmap)[https://github.com/flippakitten/frap/wiki/Roadmap] for an idea of what's coming up in the next few releases.  
+Have a look at the[Roadmap](https://github.com/flippakitten/frap/wiki/Roadmap) for an idea of what's coming up in next.  
+
 **Version 0.1.0**
 * Removed `slidy` dependency
   * Created ERB templates for flutter setup
