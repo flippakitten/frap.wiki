@@ -1,4 +1,10 @@
 Have a look at the (Roadmap)[https://github.com/flippakitten/frap/wiki/Roadmap] for an idea of what's coming up in the next few releases.  
+**Version 0.1.0**
+* Removed `slidy` dependency
+  * Created ERB templates for flutter setup
+  * Handle file adding and removal using Thor
+* Refactored CreateApp class a bit
+* Added `frap --version` command
 
 **Version 0.0.5**
 * Added Thor - http://whatisthor.com/
