@@ -1,5 +1,19 @@
 Have a look at the [Roadmap](https://github.com/flippakitten/frap/wiki/Roadmap) for an idea of what's coming up in next.  
 
+**Important Release notes:**  
+* Version 0.2.0 was released ASAP as a rework for the original directory structure which was proving to be convoluted. The new structure is to allow developers the opportunity to implement their own more advanced structure if the prefer that. The structure used was taken from numerous examples from the official flutter examples. 
+
+**Version 0.2.0**
+Note: Resource generation is a WIP, needed to get the new file structure in ASAP to ensure compatibility moving forward
+Changed
+* Refactored generators and classes
+* Changed directory and file structure for Flutter UI.
+* Added Routing to UI
+* Added pages in PopupMenuButton
+* added success information after app creation
+* Added Rails resource generation
+* UI page transition animations
+
 **Version 0.1.1**
 * Excluded docs folder to make gem 13kb (instead of 3mb 😱)
 
