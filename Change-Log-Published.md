@@ -1,7 +1,7 @@
 Have a look at the [Roadmap](https://github.com/flippakitten/frap/projects/2) for an idea of what's coming up in next.  
 
 **Version 0.2.2**
-* Cleaned generation
+* Cleaned resource generation
 * fixed indentation in config file
 * added happy path feature tests
 * added dev dependencies so specs actually pass
