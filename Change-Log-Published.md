@@ -1,7 +1,10 @@
-Have a look at the [Roadmap](https://github.com/flippakitten/frap/wiki/Roadmap) for an idea of what's coming up in next.  
+Have a look at the [Roadmap](https://github.com/flippakitten/frap/projects/2) for an idea of what's coming up in next.  
 
-**Important Release notes:**  
-* Version 0.2.0 was released ASAP as a rework for the original directory structure which was proving to be convoluted. The new structure is to allow developers the opportunity to implement their own more advanced structure if the prefer that. The structure used was taken from numerous examples from the official flutter examples. 
+**Version 0.2.2**
+* Cleaned generation
+* fixed indentation in config file
+* added happy path feature tests
+* added dev dependencies so specs actually pass
 
 **Version 0.2.1**
 * Working resource generations
@@ -11,6 +14,8 @@ Have a look at the [Roadmap](https://github.com/flippakitten/frap/wiki/Roadmap) 
 * Connect Flutter to Rails
 
 **Version 0.2.0**  
+**Important Release notes:**  
+* Version 0.2.0 was released ASAP as a rework for the original directory structure which was proving to be convoluted. The new structure is to allow developers the opportunity to implement their own more advanced structure if the prefer that. The structure used was taken from numerous examples from the official flutter examples. 
 Note: **Resource generation** is a WIP and **should not be used yet**, needed to get the new file structure in ASAP to ensure compatibility moving forward
 Changed
 * Refactored generators and classes
